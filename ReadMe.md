@@ -74,8 +74,8 @@ Outside work, I build and ship my own apps, end to end: design, code, release an
 ## 05. /activity
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.shion.dev/api?username=napender&bg_color=161B22&title_color=E6EDF2&text_color=E6EDF2&icon_color=0f5a5e&ring_color=0f5a5e&border_color=21262D&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170em" src="https://raw.githubusercontent.com/napender/napender/streak/streak.svg" alt="GitHub streak" />
+  <img height="180em" src="https://github-readme-stats.shion.dev/api?username=napender&bg_color=161B22&title_color=E6EDF2&text_color=E6EDF2&icon_color=0f5a5e&ring_color=0f5a5e&border_color=21262D&hide_border=false&include_all_commits=true&count_private=true&cache_bust=3" alt="GitHub stats" />
+  <img height="180em" src="https://raw.githubusercontent.com/napender/napender/streak/streak.svg" alt="GitHub streak" />
 </div>
 
 ---
